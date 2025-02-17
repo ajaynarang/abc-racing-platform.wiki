@@ -3,7 +3,7 @@ The is to outlines the User Experience verticals for the ABC Racing Company’s 
 
 ## Team Structure
 
-![abc-platform-Copy of verticals](https://github.com/user-attachments/assets/fad0174f-03e8-4789-90b5-dd9b4417a95b)
+[![abc-platform-Copy of verticals](https://github.com/user-attachments/assets/fad0174f-03e8-4789-90b5-dd9b4417a95b)](https://github.com/ajaynarang/abc-racing-platform/blob/main/diagrams/abc-platform-verticals.jpg)
 
 
 **Shell/Container Team**: This team is responsible for branding, design system, and the overall shell of the digital experience. They ensure consistency across the platform.
@@ -20,7 +20,7 @@ This modular approach ensures that different team can develop, optimize and scal
 
 Tech stack outlines the key technologies and tools that could be used to build the next-gen mobile/web experience. The stack is divided into four main layers:
 
-![abc-platform-tech-stack](https://github.com/user-attachments/assets/e9dffec5-0f2d-4597-943e-628f13702533)
+[![abc-platform-tech-stack](https://github.com/user-attachments/assets/e9dffec5-0f2d-4597-943e-628f13702533)](https://github.com/ajaynarang/abc-racing-platform/blob/main/diagrams/abc-platform-tech-stack.jpg)
 
 
 ## Frontend/ User Interface
@@ -57,7 +57,7 @@ This tech stack would ensures good performance, modularity, and extensibility, a
 # E2E Architecture
 The diagram shows an end-to-end interaction flow of the application, covering frontend, backend, database and analytics. 
 
-![abc-platform-e2e](https://github.com/user-attachments/assets/07606b1c-7cad-4c04-84e0-f410140e797d)
+[![abc-platform-e2e](https://github.com/user-attachments/assets/07606b1c-7cad-4c04-84e0-f410140e797d)](https://github.com/ajaynarang/abc-racing-platform/blob/main/diagrams/abc-platform-e2e.jpg)
 
 
  ## Frontend
@@ -91,7 +91,7 @@ The diagram shows an end-to-end interaction flow of the application, covering fr
 
 This outlines a **component-based, micro-frontend approach** for building a scalable vertical using **React and Next.js**.
 
-![abc-platform-frontend](https://github.com/user-attachments/assets/c53878ed-7fc2-4725-84e6-bf5a96cc9ae2)
+[![abc-platform-frontend](https://github.com/user-attachments/assets/c53878ed-7fc2-4725-84e6-bf5a96cc9ae2)](https://github.com/ajaynarang/abc-racing-platform/blob/main/diagrams/abc-platform-frontend.jpg)
 
 
 ## **Key Elements:**  
@@ -134,7 +134,7 @@ This would enable building and maintaining independent, yet interconnected front
 - Microservices architecture
 - Containerized Deployment with docker and k8 to ensure scalabilty and high availability
 - Load Balancing
-- Database horiozontal scaling
+- Database horizontal scaling
 
 ## Analytics
 - Use FullStory or Google Analytics to capture and analyze user interactions.
@@ -147,5 +147,5 @@ This would enable building and maintaining independent, yet interconnected front
 - Make use of IndexDB 
 
 # Innovation Idea to increase fan base
-We can provide features like multi-angle viewing letting users switch between different camera such as aerial views, racer view etc.  Addtionally interactive map allowing users to view key race events such as overtakes, pit stops,crashes etc. 
+We can provide features like multi-angle viewing letting users switch between different camera such as aerial views, racer view etc.  Additionally interactive map allowing users to view key race events such as overtakes, pit stops, crashes etc. 
 **
