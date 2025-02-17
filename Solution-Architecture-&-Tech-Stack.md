@@ -6,6 +6,7 @@ The is to outlines the User Experience verticals for the ABC Racing Company’s 
 ![abc-platform-verticals](https://github.com/user-attachments/assets/fab881a6-2db1-4f1f-9649-dc33d6830760)
 
 **Shell/Container Team**: This team is responsible for branding, design system, and the overall shell of the digital experience. They ensure consistency across the platform.
+
 **Feature-Specific Teams**: These teams handle different area of the user journey:
 - Fixture & Result Team: Focus on delivering race fixtures and results.
 - Ticketing/Hospitality Team: To manage ticketing, VIP access and other features.
