@@ -30,7 +30,7 @@ Tech stack outlines the key technologies and tools that could be used to build t
 - **Styling**: Tailwind CSS, CSS-in-JS, Component Library.
 - **State Management**: Redux Toolkit for efficient state management
 - **Testing**: JEST + Cypress for unit, integration, and end-to-end (E2E) testing
-- **Build & Package Management**: npm for dependency management and 
+- **Build & Package Management**: npm for dependency management 
 - **Webpack/Next.js** for bundling
   
 ## Backend (REST APIs & Server rendering)
