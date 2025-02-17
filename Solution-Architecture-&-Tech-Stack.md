@@ -3,8 +3,7 @@ The is to outlines the User Experience verticals for the ABC Racing Company’s 
 
 ## Team Structure
 
-[![abc-platform-Copy of verticals](https://github.com/user-attachments/assets/fad0174f-03e8-4789-90b5-dd9b4417a95b)](https://github.com/ajaynarang/abc-racing-platform/blob/main/diagrams/abc-platform-verticals.jpg)
-
+![abc-platform-verticals](https://github.com/user-attachments/assets/fab881a6-2db1-4f1f-9649-dc33d6830760)
 
 **Shell/Container Team**: This team is responsible for branding, design system, and the overall shell of the digital experience. They ensure consistency across the platform.
 **Feature-Specific Teams**: These teams handle different area of the user journey:
@@ -20,7 +19,8 @@ This modular approach ensures that different team can develop, optimize and scal
 
 Tech stack outlines the key technologies and tools that could be used to build the next-gen mobile/web experience. The stack is divided into four main layers:
 
-[![abc-platform-tech-stack](https://github.com/user-attachments/assets/e9dffec5-0f2d-4597-943e-628f13702533)](https://github.com/ajaynarang/abc-racing-platform/blob/main/diagrams/abc-platform-tech-stack.jpg)
+![abc-platform-tech-stack](https://github.com/user-attachments/assets/3352ef6d-a4c3-48a4-9354-388a3936115f)
+
 
 
 ## Frontend/ User Interface
@@ -57,10 +57,10 @@ This tech stack would ensures good performance, modularity, and extensibility, a
 # E2E Architecture
 The diagram shows an end-to-end interaction flow of the application, covering frontend, backend, database and analytics. 
 
-[![abc-platform-e2e](https://github.com/user-attachments/assets/07606b1c-7cad-4c04-84e0-f410140e797d)](https://github.com/ajaynarang/abc-racing-platform/blob/main/diagrams/abc-platform-e2e.jpg)
+![abc-platform-e2e](https://github.com/user-attachments/assets/d9a2a301-20d8-48dc-b5f8-fb79455bebde)
 
 
- ## Frontend
+## Frontend
    - Users access the application via mobile or web browsers.
    - Service workers browser cache (PWA) could be used for offline support. 
    - Static content is served from a CDN/Edge server for better performance.
@@ -91,7 +91,8 @@ The diagram shows an end-to-end interaction flow of the application, covering fr
 
 This outlines a **component-based, micro-frontend approach** for building a scalable vertical using **React and Next.js**.
 
-[![abc-platform-frontend](https://github.com/user-attachments/assets/c53878ed-7fc2-4725-84e6-bf5a96cc9ae2)](https://github.com/ajaynarang/abc-racing-platform/blob/main/diagrams/abc-platform-frontend.jpg)
+![abc-platform-frontend](https://github.com/user-attachments/assets/da0ce89f-f147-40ff-b4bb-12ada087177a)
+
 
 
 ## **Key Elements:**  
