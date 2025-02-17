@@ -149,4 +149,3 @@ This would enable building and maintaining independent, yet interconnected front
 
 # Innovation Idea to increase fan base
 We can provide features like multi-angle viewing letting users switch between different camera such as aerial views, racer view etc.  Additionally interactive map allowing users to view key race events such as overtakes, pit stops, crashes etc. 
-**
